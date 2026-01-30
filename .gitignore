@@ -1,0 +1,8 @@
+sargun20-e5f0e5945226.json
+.env
+config.json
+node_modules/
+venv/
+dist/
+build/
+__pycache__/
